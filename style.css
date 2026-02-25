@@ -1,0 +1,90 @@
+body {
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    background-color: skyblue;
+}
+
+.titleSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: peachpuff;
+    column-gap: 50px;
+    background-color: lightseagreen;
+}
+
+.scores {
+    display: none;
+}
+
+.startDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: skyblue;
+}
+
+.start {
+    display: inline-block;
+    border:2px;
+    border-radius: 50px;
+    padding: 4px 12px;
+    margin-top:50px;
+    color: peachpuff;
+    font-size: 200px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: lightseagreen;
+}
+
+.start:hover {
+    background-color: seagreen;
+    color: coral;
+}
+
+.rpsDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: skyblue;
+}
+
+.option {
+    display: none;
+    border:2px;
+    border-radius: 50px;
+    padding: 4px 12px;
+    margin-top:12px;
+    color: peachpuff;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: lightseagreen;
+}
+
+.option:hover {
+    background-color: seagreen;
+    color: coral;
+}
+
+.selection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.selectionItems {
+    display: none;
+    color: skyblue;
+    border:2px;
+    border-radius: 50px;
+    padding: 4px 12px;
+    margin-top:12px;
+    margin-bottom:12px;
+    color: peachpuff;
+    font-size: 100px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: lightseagreen;
+}
